@@ -1,17 +1,13 @@
 name: Metrics
 
 on:
-  # Refresh once a day
   schedule:
     - cron: "0 0 * * *"
-  # Allow manual runs
   workflow_dispatch:
-  # Regenerate on every push to main
   push:
     branches:
       - main
 
-# Needed so the generated SVGs can be committed back to the repo
 permissions:
   contents: write
 
@@ -19,10 +15,6 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      # 1) Overview card: stats, activity, repositories + language breakdown
-      #    Uses METRICS_TOKEN (a PAT) — the default GITHUB_TOKEN cannot return
-      #    per-repository language data, so the languages card comes out empty.
-      #    Action is pinned to a fixed release (not @latest) for supply-chain safety.
       - name: Overview metrics
         uses: lowlighter/metrics@v3.34
         with:
@@ -37,7 +29,6 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_colors: github
 
-      # 2) Full-year contribution calendar (replaces the flaky streak card)
       - name: Isocalendar metrics
         uses: lowlighter/metrics@v3.34
         with:
