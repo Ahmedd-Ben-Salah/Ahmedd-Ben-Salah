@@ -35,7 +35,7 @@ I'm a third year engineering student in Networks and Telecommunications at INSAT
 #### Quick facts
 - 🥇 1st place, Dronathon 3.0 (autonomous rescue drone)
 - 🥉 3rd place, IEEE Micromouse, first edition in Tunisia
-- 🥉 3rd of 16, NXP Cup national competition
+- 🥉 3rd of 16, NXP Cup EMEA (Algeria and Tunisia)
 - 💼 6 months at Welyne building LLM agents
 - 🇹🇳 Arabic, French, English
 
